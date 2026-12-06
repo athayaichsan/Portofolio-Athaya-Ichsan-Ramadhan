@@ -956,7 +956,7 @@
       </div>
     </section>
 
-    <!-- Projects Section (Urutan Terbaru -> Terlama) -->
+    <!-- Projects Section -->
     <section id="projects">
       <div class="section-header">
         <span class="section-tag">Portofolio Projek</span>
@@ -972,7 +972,7 @@
       </div>
 
       <div class="projects-grid">
-        <!-- Project 1: AMCloud (Terbaru) -->
+        <!-- Project 1: AMCloud -->
         <div class="project-card" data-category="cloud">
           <img src="https://raw.githubusercontent.com/Athaya25133/Portofolio-Athaya-Ichsan-Ramadhan/main/image_6bd167.jpg" alt="AMCloud" class="project-thumb" onerror="this.src='https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80'">
           <div class="project-body">
@@ -1060,7 +1060,7 @@
       </div>
     </section>
 
-    <!-- Experience Section dengan Foto Dokumentasi -->
+    <!-- Experience Section (Lokal Foto nyambai.jpg dan egm.jpg) -->
     <section id="experience">
       <div class="section-header">
         <span class="section-tag">Pengalaman</span>
@@ -1075,9 +1075,9 @@
             <h3 class="timeline-role">Wakil Ketua Divisi Ekonomi Kreatif</h3>
             <div class="timeline-org">Kabinet Nyambai Gawi Gadjah Lampung (Okt 2025 – Sep 2026)</div>
             
-            <!-- Preview Foto Dokumentasi -->
+            <!-- Preview Foto Dokumentasi Lokal -->
             <div style="margin-bottom: 16px; cursor: pointer;" onclick="openModal('modal-exp-nyambai')">
-              <img src="https://raw.githubusercontent.com/Athaya25133/Portofolio-Athaya-Ichsan-Ramadhan/main/image_c1a478.jpg" alt="Dokumentasi Culfest Expo 2026" class="project-thumb" style="border-radius: 12px; height: 200px; width: 100%; object-fit: cover; border: 1px solid var(--border-color);" onerror="this.src='https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=80'">
+              <img src="nyambai.jpg" alt="Dokumentasi Culfest Expo 2026" class="project-thumb" style="border-radius: 12px; height: 200px; width: 100%; object-fit: cover; border: 1px solid var(--border-color);">
               <div style="font-size: 0.78rem; color: var(--primary); font-weight: 600; margin-top: 6px; display: flex; align-items: center; gap: 6px;">
                 <i class="fa-solid fa-image"></i> Klik untuk melihat foto dokumentasi Culfest Expo 2026
               </div>
@@ -1098,9 +1098,9 @@
             <h3 class="timeline-role">Staff Divisi Fundraising (Kemitraan &amp; Sponsorship)</h3>
             <div class="timeline-org">Ekspedisi Gadjah Mada (Des 2025 – Feb 2026)</div>
             
-            <!-- Preview Foto Dokumentasi -->
+            <!-- Preview Foto Dokumentasi Lokal -->
             <div style="margin-bottom: 16px; cursor: pointer;" onclick="openModal('modal-exp-egm')">
-              <img src="https://raw.githubusercontent.com/Athaya25133/Portofolio-Athaya-Ichsan-Ramadhan/main/image_c1a858.jpg" alt="Dokumentasi Panitia Ekspedisi Gadjah Mada" class="project-thumb" style="border-radius: 12px; height: 200px; width: 100%; object-fit: cover; border: 1px solid var(--border-color);" onerror="this.src='https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80'">
+              <img src="egm.jpg" alt="Dokumentasi Panitia Ekspedisi Gadjah Mada" class="project-thumb" style="border-radius: 12px; height: 200px; width: 100%; object-fit: cover; border: 1px solid var(--border-color);">
               <div style="font-size: 0.78rem; color: var(--primary); font-weight: 600; margin-top: 6px; display: flex; align-items: center; gap: 6px;">
                 <i class="fa-solid fa-image"></i> Klik untuk melihat foto dokumentasi panitia Ekspedisi Gadjah Mada
               </div>
@@ -1170,7 +1170,6 @@
   </footer>
 
   <!-- Modals Popup Proyek -->
-  <!-- Modal AMCloud -->
   <div id="modal-amcloud" class="modal-overlay">
     <div class="modal-box">
       <button class="modal-close" onclick="closeModal('modal-amcloud')">&times;</button>
@@ -1191,7 +1190,6 @@
     </div>
   </div>
 
-  <!-- Modal Deteksi APD -->
   <div id="modal-yolo" class="modal-overlay">
     <div class="modal-box">
       <button class="modal-close" onclick="closeModal('modal-yolo')">&times;</button>
@@ -1212,7 +1210,6 @@
     </div>
   </div>
 
-  <!-- Modal Smart Fruit -->
   <div id="modal-fruit" class="modal-overlay">
     <div class="modal-box">
       <button class="modal-close" onclick="closeModal('modal-fruit')">&times;</button>
@@ -1233,7 +1230,6 @@
     </div>
   </div>
 
-  <!-- Modal Fire Fighting Robot -->
   <div id="modal-robot" class="modal-overlay">
     <div class="modal-box">
       <button class="modal-close" onclick="closeModal('modal-robot')">&times;</button>
@@ -1254,7 +1250,6 @@
     </div>
   </div>
 
-  <!-- Modal Fiber Optics -->
   <div id="modal-fiber" class="modal-overlay">
     <div class="modal-box">
       <button class="modal-close" onclick="closeModal('modal-fiber')">&times;</button>
@@ -1271,27 +1266,25 @@
     </div>
   </div>
 
-  <!-- Modals Popup Foto Organisasi -->
-  <!-- Modal Foto Nyambai Gawi Gadjah Lampung -->
+  <!-- Modals Popup Foto Organisasi (Lokal Foto nyambai.jpg dan egm.jpg) -->
   <div id="modal-exp-nyambai" class="modal-overlay">
     <div class="modal-box">
       <button class="modal-close" onclick="closeModal('modal-exp-nyambai')">&times;</button>
       <span class="project-cat">Dokumentasi Organisasi</span>
       <h3 style="font-size: 1.3rem; margin-bottom: 12px;">Kabinet Nyambai Gawi Gadjah Lampung</h3>
-      <img src="https://raw.githubusercontent.com/Athaya25133/Portofolio-Athaya-Ichsan-Ramadhan/main/image_c1a478.jpg" alt="Foto Bersama Culfest Expo 2026" class="modal-img-preview" style="max-height: 400px; object-fit: contain;" onerror="this.src='https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=80'">
+      <img src="nyambai.jpg" alt="Foto Bersama Culfest Expo 2026" class="modal-img-preview" style="max-height: 400px; object-fit: contain;">
       <p style="color:var(--text-muted); font-size:0.88rem; text-align: center;">
         Dokumentasi operasional booth kebudayaan Lampung pada Cultural Festival Expo 2026 bersama jajaran panitia dan pengurus divisi.
       </p>
     </div>
   </div>
 
-  <!-- Modal Foto Ekspedisi Gadjah Mada -->
   <div id="modal-exp-egm" class="modal-overlay">
     <div class="modal-box">
       <button class="modal-close" onclick="closeModal('modal-exp-egm')">&times;</button>
       <span class="project-cat">Dokumentasi Panitia Event</span>
       <h3 style="font-size: 1.3rem; margin-bottom: 12px;">Ekspedisi Gadjah Mada — Divisi Fundraising</h3>
-      <img src="https://raw.githubusercontent.com/Athaya25133/Portofolio-Athaya-Ichsan-Ramadhan/main/image_c1a858.jpg" alt="Foto Panitia Ekspedisi Gadjah Mada" class="modal-img-preview" style="max-height: 400px; object-fit: contain;" onerror="this.src='https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80'">
+      <img src="egm.jpg" alt="Foto Panitia Ekspedisi Gadjah Mada" class="modal-img-preview" style="max-height: 400px; object-fit: contain;">
       <p style="color:var(--text-muted); font-size:0.88rem; text-align: center;">
         Dokumentasi seluruh panitia Ekspedisi Gadjah Mada (termasuk Divisi Fundraising) pada pelaksanaan kegiatan lapangan.
       </p>
