@@ -768,7 +768,7 @@
 
     .modal-img-preview {
       width: 100%;
-      max-height: 280px;
+      max-height: 300px;
       object-fit: cover;
       border-radius: 12px;
       margin-bottom: 20px;
@@ -1060,7 +1060,7 @@
       </div>
     </section>
 
-    <!-- Experience Section -->
+    <!-- Experience Section dengan Foto Dokumentasi -->
     <section id="experience">
       <div class="section-header">
         <span class="section-tag">Pengalaman</span>
@@ -1068,11 +1068,21 @@
       </div>
 
       <div class="timeline-wrapper">
+        <!-- Pengalaman 1: Kabinet Nyambai Gawi Gadjah Lampung -->
         <div class="timeline-item">
           <div class="timeline-dot"></div>
           <div class="timeline-content">
             <h3 class="timeline-role">Wakil Ketua Divisi Ekonomi Kreatif</h3>
             <div class="timeline-org">Kabinet Nyambai Gawi Gadjah Lampung (Okt 2025 – Sep 2026)</div>
+            
+            <!-- Preview Foto Dokumentasi -->
+            <div style="margin-bottom: 16px; cursor: pointer;" onclick="openModal('modal-exp-nyambai')">
+              <img src="https://raw.githubusercontent.com/Athaya25133/Portofolio-Athaya-Ichsan-Ramadhan/main/image_c1a478.jpg" alt="Dokumentasi Culfest Expo 2026" class="project-thumb" style="border-radius: 12px; height: 200px; width: 100%; object-fit: cover; border: 1px solid var(--border-color);" onerror="this.src='https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=80'">
+              <div style="font-size: 0.78rem; color: var(--primary); font-weight: 600; margin-top: 6px; display: flex; align-items: center; gap: 6px;">
+                <i class="fa-solid fa-image"></i> Klik untuk melihat foto dokumentasi Culfest Expo 2026
+              </div>
+            </div>
+
             <ul class="timeline-bullets">
               <li><strong>Operasional Booth Culfest Expo 2026:</strong> Memimpin perancangan booth kebudayaan Lampung, strategi pemasaran produk khas, serta alur penugasan tim sales.</li>
               <li><strong>Manajemen Sponsorship &amp; Kemitraan:</strong> Mengelola kerja sama kemitraan UMKM untuk penyediaan suplai produk khas acara.</li>
@@ -1081,11 +1091,21 @@
           </div>
         </div>
 
+        <!-- Pengalaman 2: Ekspedisi Gadjah Mada -->
         <div class="timeline-item">
           <div class="timeline-dot"></div>
           <div class="timeline-content">
             <h3 class="timeline-role">Staff Divisi Fundraising (Kemitraan &amp; Sponsorship)</h3>
             <div class="timeline-org">Ekspedisi Gadjah Mada (Des 2025 – Feb 2026)</div>
+            
+            <!-- Preview Foto Dokumentasi -->
+            <div style="margin-bottom: 16px; cursor: pointer;" onclick="openModal('modal-exp-egm')">
+              <img src="https://raw.githubusercontent.com/Athaya25133/Portofolio-Athaya-Ichsan-Ramadhan/main/image_c1a858.jpg" alt="Dokumentasi Panitia Ekspedisi Gadjah Mada" class="project-thumb" style="border-radius: 12px; height: 200px; width: 100%; object-fit: cover; border: 1px solid var(--border-color);" onerror="this.src='https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80'">
+              <div style="font-size: 0.78rem; color: var(--primary); font-weight: 600; margin-top: 6px; display: flex; align-items: center; gap: 6px;">
+                <i class="fa-solid fa-image"></i> Klik untuk melihat foto dokumentasi panitia Ekspedisi Gadjah Mada
+              </div>
+            </div>
+
             <ul class="timeline-bullets">
               <li>Mengelola pencarian dana operasional dan menyusun proposal kemitraan resmi dengan sponsor eksternal sektor FnB &amp; PTPN.</li>
               <li>Mengomandoi penjualan merchandise resmi acara untuk menyokong kebutuhan perolehan dana mandiri event.</li>
@@ -1149,7 +1169,7 @@
     </div>
   </footer>
 
-  <!-- Modals Popup -->
+  <!-- Modals Popup Proyek -->
   <!-- Modal AMCloud -->
   <div id="modal-amcloud" class="modal-overlay">
     <div class="modal-box">
@@ -1248,6 +1268,33 @@
         <li><strong>Pemetaan Cakupan:</strong> Signal Level Coverage (DL), Automatic Cell Planning (ACP), &amp; Multi-point Interference.</li>
         <li><strong>Evaluasi Transmisi:</strong> Analisis redaman jaringan optik dan pengujian kualitas sinyal menggunakan BER Analyzer &amp; Eye Diagram.</li>
       </ul>
+    </div>
+  </div>
+
+  <!-- Modals Popup Foto Organisasi -->
+  <!-- Modal Foto Nyambai Gawi Gadjah Lampung -->
+  <div id="modal-exp-nyambai" class="modal-overlay">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal('modal-exp-nyambai')">&times;</button>
+      <span class="project-cat">Dokumentasi Organisasi</span>
+      <h3 style="font-size: 1.3rem; margin-bottom: 12px;">Kabinet Nyambai Gawi Gadjah Lampung</h3>
+      <img src="https://raw.githubusercontent.com/Athaya25133/Portofolio-Athaya-Ichsan-Ramadhan/main/image_c1a478.jpg" alt="Foto Bersama Culfest Expo 2026" class="modal-img-preview" style="max-height: 400px; object-fit: contain;" onerror="this.src='https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=80'">
+      <p style="color:var(--text-muted); font-size:0.88rem; text-align: center;">
+        Dokumentasi operasional booth kebudayaan Lampung pada Cultural Festival Expo 2026 bersama jajaran panitia dan pengurus divisi.
+      </p>
+    </div>
+  </div>
+
+  <!-- Modal Foto Ekspedisi Gadjah Mada -->
+  <div id="modal-exp-egm" class="modal-overlay">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal('modal-exp-egm')">&times;</button>
+      <span class="project-cat">Dokumentasi Panitia Event</span>
+      <h3 style="font-size: 1.3rem; margin-bottom: 12px;">Ekspedisi Gadjah Mada — Divisi Fundraising</h3>
+      <img src="https://raw.githubusercontent.com/Athaya25133/Portofolio-Athaya-Ichsan-Ramadhan/main/image_c1a858.jpg" alt="Foto Panitia Ekspedisi Gadjah Mada" class="modal-img-preview" style="max-height: 400px; object-fit: contain;" onerror="this.src='https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80'">
+      <p style="color:var(--text-muted); font-size:0.88rem; text-align: center;">
+        Dokumentasi seluruh panitia Ekspedisi Gadjah Mada (termasuk Divisi Fundraising) pada pelaksanaan kegiatan lapangan.
+      </p>
     </div>
   </div>
 
