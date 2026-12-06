@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>Athaya Ichsan Ramadhan — Portfolio</title>
+  <title>Athaya Ichsan Ramadhan — Network & Infrastructure Portfolio</title>
   
   <!-- Font & Icons -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -501,8 +501,16 @@
       box-shadow: var(--shadow-lg);
     }
 
+    .project-thumb {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+      border-bottom: 1px solid var(--border-color);
+      background-color: var(--bg-card-sub);
+    }
+
     .project-body {
-      padding: 28px;
+      padding: 24px;
       display: flex;
       flex-direction: column;
       flex-grow: 1;
@@ -518,16 +526,16 @@
     }
 
     .project-title {
-      font-size: 1.25rem;
+      font-size: 1.2rem;
       font-weight: 700;
       margin-bottom: 12px;
       line-height: 1.3;
     }
 
     .project-desc {
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       color: var(--text-muted);
-      margin-bottom: 20px;
+      margin-bottom: 16px;
       flex-grow: 1;
     }
 
@@ -535,7 +543,7 @@
       display: flex;
       flex-wrap: wrap;
       gap: 6px;
-      margin-bottom: 24px;
+      margin-bottom: 20px;
     }
 
     .btn-detail {
@@ -553,6 +561,7 @@
       align-items: center;
       justify-content: center;
       gap: 6px;
+      text-decoration: none;
     }
 
     .btn-detail:hover {
@@ -733,7 +742,7 @@
     .modal-box {
       background: var(--bg-card);
       border-radius: 20px;
-      max-width: 650px;
+      max-width: 680px;
       width: 100%;
       max-height: 85vh;
       overflow-y: auto;
@@ -755,6 +764,15 @@
       cursor: pointer;
       font-size: 1.1rem;
       color: var(--text-muted);
+    }
+
+    .modal-img-preview {
+      width: 100%;
+      max-height: 280px;
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 20px;
+      border: 1px solid var(--border-color);
     }
 
     .toast {
@@ -835,7 +853,7 @@
       <div>
         <div class="status-pill">
           <span class="status-dot"></span>
-          Mahasiswa UGM | Open for Internships & Projects
+          Mahasiswa UGM | Open for Network & System Engineering Roles
         </div>
         <h1 class="hero-title">
           Athaya Ichsan <span>Ramadhan</span>
@@ -844,18 +862,18 @@
           <span id="typedText"></span>
         </div>
         <p class="hero-desc">
-          Fokus pada perancangan <strong>Infrastruktur Private Cloud &amp; Network Security</strong>, pengamanan Server Linux, jaringan Serat Optik, serta integrasi sistem cerdas berbasis IoT &amp; Deep Learning.
+          Berfokus pada perancangan <strong>Infrastruktur Network Engineering, Private Cloud &amp; Security</strong>, administrasi Server Linux, simulasi jaringan Serat Optik, serta integrasi sistem cerdas berbasis IoT &amp; Computer Vision.
         </p>
         <div class="hero-ctas">
           <a href="#projects" class="btn-primary">
-            Eksplorasi Projek Perkuliahan <i class="fa-solid fa-arrow-down"></i>
+            Eksplorasi Projek Terkini <i class="fa-solid fa-arrow-down"></i>
           </a>
           <a href="#contact" class="btn-secondary">
             Hubungi Langsung <i class="fa-solid fa-paper-plane"></i>
           </a>
         </div>
         <div class="quick-contacts">
-          <a href="https://github.com/athayaichsan" target="_blank" class="social-link-btn">
+          <a href="https://github.com/Athaya25133" target="_blank" class="social-link-btn">
             <i class="fa-brands fa-github"></i> GitHub Profile <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.75rem;"></i>
           </a>
           <a href="https://www.linkedin.com/in/athaya-ichsan-ramadhan-3a92a1329" target="_blank" class="social-link-btn">
@@ -869,22 +887,22 @@
         <div class="highlight-card">
           <div class="highlight-icon"><i class="fa-solid fa-cloud"></i></div>
           <div>
-            <h3 class="highlight-title">Private Cloud &amp; Infrastructure</h3>
-            <p class="highlight-desc">Merancang 3-Node Load-Balanced FastAPI Cluster berbasis Nginx Upstream di Ubuntu Server.</p>
+            <h3 class="highlight-title">Private Cloud &amp; 3-Node Cluster</h3>
+            <p class="highlight-desc">Pengembangan AMCloud dengan Nginx Reverse Proxy, Squid Proxy, dan failover cluster bertoleransi kesalahan.</p>
           </div>
         </div>
         <div class="highlight-card">
           <div class="highlight-icon"><i class="fa-solid fa-network-wired"></i></div>
           <div>
-            <h3 class="highlight-title">IoT Network Architecture</h3>
-            <p class="highlight-desc">Perancangan jaringan Smart Agriculture: Inter-VLAN Routing, DHCP Relay, &amp; ACL Security.</p>
+            <h3 class="highlight-title">Network Engineering &amp; Security</h3>
+            <p class="highlight-desc">Konfigurasi Cisco &amp; MikroTik (BGP, OSPF, RIPv2, Mangle, UFW Firewall, Inter-VLAN, WireGuard VPN).</p>
           </div>
         </div>
         <div class="highlight-card">
           <div class="highlight-icon"><i class="fa-solid fa-handshake"></i></div>
           <div>
             <h3 class="highlight-title">Sponsorship &amp; Leadership</h3>
-            <p class="highlight-desc">Pengalaman kemitraan sponsor (PTPN &amp; mitra lokal) serta operasional booth Culfest Expo 2026.</p>
+            <p class="highlight-desc">Pengalaman kemitraan sponsor (PTPN &amp; UMKM lokal) serta operasional booth Culfest Expo 2026.</p>
           </div>
         </div>
       </div>
@@ -902,11 +920,11 @@
           <h3 class="skill-cat">Networking &amp; Security</h3>
           <div class="skill-tags">
             <span class="tag">Cisco Packet Tracer</span>
-            <span class="tag">VLAN &amp; Trunking</span>
-            <span class="tag">Inter-VLAN Routing</span>
-            <span class="tag">ACL Security</span>
             <span class="tag">MikroTik RouterOS</span>
-            <span class="tag">WinBox</span>
+            <span class="tag">BGP &amp; OSPF</span>
+            <span class="tag">Inter-VLAN Routing</span>
+            <span class="tag">Firewall NAT &amp; Mangle</span>
+            <span class="tag">Cisco CyberOps</span>
             <span class="tag">OptiSystem</span>
             <span class="tag">BER Analyzer</span>
           </div>
@@ -917,119 +935,126 @@
           <div class="skill-tags">
             <span class="tag">Ubuntu Server</span>
             <span class="tag">Nginx Upstream</span>
-            <span class="tag">Squid Proxy</span>
+            <span class="tag">Squid Proxy &amp; SARG</span>
             <span class="tag">BIND9 DNS</span>
-            <span class="tag">DHCP Server/Relay</span>
-            <span class="tag">Grafana</span>
+            <span class="tag">Grafana Telemetry</span>
+            <span class="tag">Docker Containers</span>
           </div>
         </div>
         <div class="skill-card">
           <div class="skill-icon"><i class="fa-solid fa-microchip"></i></div>
           <h3 class="skill-cat">IoT &amp; Deep Learning</h3>
           <div class="skill-tags">
-            <span class="tag">ESP32</span>
-            <span class="tag">Sensor Berat &amp; Kamera</span>
-            <span class="tag">Python</span>
-            <span class="tag">YOLOv11</span>
+            <span class="tag">ESP32 &amp; NodeMCU</span>
+            <span class="tag">Python Essentials</span>
+            <span class="tag">YOLOv11 Vision</span>
             <span class="tag">Bot Telegram</span>
-            <span class="tag">PostgreSQL</span>
+            <span class="tag">ThingSpeak IoT</span>
+            <span class="tag">FastAPI</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Projects Section -->
+    <!-- Projects Section (Urutan Terbaru -> Terlama) -->
     <section id="projects">
       <div class="section-header">
         <span class="section-tag">Portofolio Projek</span>
-        <h2 class="section-title">Projek Rekayasa Perkuliahan</h2>
+        <h2 class="section-title">Dokumentasi Proyek Rekayasa</h2>
       </div>
 
       <div class="project-filters">
         <button class="filter-btn active" onclick="filterProjects('all')">Semua Projek</button>
-        <button class="filter-btn" onclick="filterProjects('network')">Network &amp; Security</button>
-        <button class="filter-btn" onclick="filterProjects('iot')">IoT &amp; Smart System</button>
         <button class="filter-btn" onclick="filterProjects('cloud')">Cloud &amp; Server</button>
+        <button class="filter-btn" onclick="filterProjects('ai')">AI &amp; Vision</button>
+        <button class="filter-btn" onclick="filterProjects('iot')">IoT &amp; Robotics</button>
+        <button class="filter-btn" onclick="filterProjects('network')">Network &amp; Telecom</button>
       </div>
 
       <div class="projects-grid">
-        <!-- Project 1: Smart Fruit Quality Detection -->
-        <div class="project-card" data-category="network iot">
-          <div class="project-body">
-            <span class="project-cat">Smart Agriculture &amp; IoT Network</span>
-            <h3 class="project-title">Smart Fruit Quality Detection &amp; Enterprise Network</h3>
-            <p class="project-desc">Sistem deteksi &amp; sortir kualitas jeruk otomatis berbasis ESP32, kamera, dan sensor berat dengan infrastruktur jaringan perusahaan ter-segmentasi VLAN, Inter-VLAN Routing, DHCP, &amp; ACL Security.</p>
-            <div class="project-tech">
-              <span class="tag">ESP32</span>
-              <span class="tag">Packet Tracer</span>
-              <span class="tag">VLAN / Trunking</span>
-              <span class="tag">Inter-VLAN Routing</span>
-              <span class="tag">ACL Security</span>
-            </div>
-            <button class="btn-detail" onclick="openModal('modal-fruit')">Rincian Arsitektur &amp; Jaringan <i class="fa-solid fa-arrow-right"></i></button>
-          </div>
-        </div>
-
-        <!-- Project 2: AMCloud -->
+        <!-- Project 1: AMCloud (Terbaru) -->
         <div class="project-card" data-category="cloud">
+          <img src="https://raw.githubusercontent.com/Athaya25133/Portofolio-Athaya-Ichsan-Ramadhan/main/image_6bd167.jpg" alt="AMCloud" class="project-thumb" onerror="this.src='https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80'">
           <div class="project-body">
             <span class="project-cat">Private Cloud &amp; Infrastructure</span>
             <h3 class="project-title">AMCloud — Private Cloud &amp; 3-Node API Cluster</h3>
-            <p class="project-desc">Infrastruktur Private Cloud bertoleransi kesalahan (failover) dengan 3-Node FastAPI Load Balancer di balik Nginx Reverse Proxy pada Ubuntu Server.</p>
+            <p class="project-desc">Infrastruktur portal private cloud &amp; telemetri bertoleransi kesalahan (99.9% availability) dengan 3-Node FastAPI Worker Cluster di balik Nginx Reverse Proxy pada Ubuntu Server.</p>
             <div class="project-tech">
               <span class="tag">Ubuntu Server</span>
-              <span class="tag">Nginx</span>
-              <span class="tag">FastAPI</span>
-              <span class="tag">PostgreSQL</span>
+              <span class="tag">Nginx Upstream</span>
+              <span class="tag">Squid Proxy</span>
+              <span class="tag">Docker</span>
               <span class="tag">Grafana</span>
             </div>
             <button class="btn-detail" onclick="openModal('modal-amcloud')">Rincian Arsitektur Sistem <i class="fa-solid fa-arrow-right"></i></button>
           </div>
         </div>
 
-        <!-- Project 3: IoT Fire Fighting Robot -->
-        <div class="project-card" data-category="iot">
+        <!-- Project 2: Sistem Deteksi APD -->
+        <div class="project-card" data-category="ai">
+          <img src="https://raw.githubusercontent.com/Athaya25133/Portofolio-Athaya-Ichsan-Ramadhan/main/X-Banner%20APD%20Lantai%20Bor%20Migas%20%E2%80%93%20Revisi%20Expo%20Kelompok%206.pdf_20261202_091516_0000.jpg" alt="Sistem Deteksi APD" class="project-thumb" onerror="this.src='https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80'">
           <div class="project-body">
-            <span class="project-cat">Embedded System &amp; IoT</span>
-            <h3 class="project-title">Fire Fighting Robot — Auto Fire Chaser &amp; Extinguisher</h3>
-            <p class="project-desc">Robot pemadam api otonom berbasis ESP32 dengan 3 sensor IR flame, aktuator servo pemadam, dan notifikasi darurat Bot Telegram.</p>
+            <span class="project-cat">Computer Vision &amp; K3 Safety</span>
+            <h3 class="project-title">Sistem Deteksi APD Otomatis Berbasis YOLOv11</h3>
+            <p class="project-desc">Sistem pengawasan K3 otomatis (mAP@50 89.03%) untuk memantau kepatuhan helm, kacamata, sarung tangan, dan sepatu safety secara real-time pada lantai bor migas PT Parama Data Unit.</p>
             <div class="project-tech">
-              <span class="tag">ESP32</span>
-              <span class="tag">Sensor IR</span>
-              <span class="tag">L298N</span>
-              <span class="tag">Bot Telegram</span>
+              <span class="tag">YOLOv11s Pose</span>
+              <span class="tag">Python</span>
+              <span class="tag">FastAPI</span>
+              <span class="tag">Next.js React</span>
             </div>
-            <button class="btn-detail" onclick="openModal('modal-robot')">Rincian Sistem Robot <i class="fa-solid fa-arrow-right"></i></button>
+            <button class="btn-detail" onclick="openModal('modal-yolo')">Rincian Model AI &amp; K3 <i class="fa-solid fa-arrow-right"></i></button>
           </div>
         </div>
 
-        <!-- Project 4: YOLOv11 -->
-        <div class="project-card" data-category="iot">
+        <!-- Project 3: Smart Fruit -->
+        <div class="project-card" data-category="iot network">
+          <img src="https://raw.githubusercontent.com/Athaya25133/Portofolio-Athaya-Ichsan-Ramadhan/main/WhatsApp%20Image%202026-12-06%20at%2000.02.22.jpeg" alt="Smart Fruit" class="project-thumb" onerror="this.src='https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80'">
           <div class="project-body">
-            <span class="project-cat">Computer Vision &amp; AI</span>
-            <h3 class="project-title">Sistem Deteksi APD Otomatis Berbasis YOLOv11</h3>
-            <p class="project-desc">Model Computer Vision untuk mendeteksi 4 kategori Alat Pelindung Diri (helm, kacamata, sarung tangan, sepatu) pada industri migas.</p>
+            <span class="project-cat">Smart Agriculture &amp; IoT</span>
+            <h3 class="project-title">Smart Fruit Quality Detection &amp; Enterprise Network</h3>
+            <p class="project-desc">Sistem deteksi &amp; sortir kualitas buah otomatis berbasis IoT ESP32 pada chute ganda yang terintegrasi dengan segmentasi jaringan VLAN, Inter-VLAN Routing, &amp; ACL Security.</p>
             <div class="project-tech">
-              <span class="tag">Python</span>
-              <span class="tag">YOLOv11</span>
-              <span class="tag">Computer Vision</span>
+              <span class="tag">ESP32 Board</span>
+              <span class="tag">Dual Chute Sorter</span>
+              <span class="tag">ThingSpeak</span>
+              <span class="tag">Packet Tracer</span>
             </div>
-            <button class="btn-detail" onclick="openModal('modal-yolo')">Rincian Model AI <i class="fa-solid fa-arrow-right"></i></button>
+            <button class="btn-detail" onclick="openModal('modal-fruit')">Rincian Arsitektur &amp; Mekanisme <i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+
+        <!-- Project 4: Fire Fighting Robot -->
+        <div class="project-card" data-category="iot">
+          <img src="https://raw.githubusercontent.com/Athaya25133/Portofolio-Athaya-Ichsan-Ramadhan/main/image_61e38a.jpg" alt="Fire Fighting Robot" class="project-thumb" onerror="this.src='https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=800&q=80'">
+          <div class="project-body">
+            <span class="project-cat">Robotics &amp; Embedded System</span>
+            <h3 class="project-title">Fire Fighting Robot — Auto Fire Chaser &amp; Extinguisher</h3>
+            <p class="project-desc">Robot pemadam api otonom berbasis NodeMCU ESP32 yang memanfaatkan 3 sensor inframerah flame, driver L298N 4WD, pompa air DC, serta Notifikasi Darurat Bot Telegram.</p>
+            <div class="project-tech">
+              <span class="tag">ESP32</span>
+              <span class="tag">Flame Array Sensor</span>
+              <span class="tag">L298N Driver</span>
+              <span class="tag">Bot Telegram</span>
+            </div>
+            <button class="btn-detail" onclick="openModal('modal-robot')">Rincian Hardware &amp; Bot <i class="fa-solid fa-arrow-right"></i></button>
           </div>
         </div>
 
         <!-- Project 5: Fiber Optics -->
         <div class="project-card" data-category="network">
+          <img src="https://raw.githubusercontent.com/Athaya25133/Portofolio-Athaya-Ichsan-Ramadhan/main/image_6c3e0b.png" alt="Desain Jaringan Fiber Optik" class="project-thumb" onerror="this.src='https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=800&q=80'">
           <div class="project-body">
-            <span class="project-cat">Telecommunication</span>
+            <span class="project-cat">Telecommunication &amp; FTTx</span>
             <h3 class="project-title">Desain Jaringan Fiber Optik STO Telkom Malang Kota</h3>
-            <p class="project-desc">Simulasi topologi fisik &amp; logis serat optik serta pengujian keandalan 8 jalur penerima menggunakan analisis BER &amp; Eye Diagram.</p>
+            <p class="project-desc">Simulasi topologi jaringan serat optik serta pemetaan sinyal DL coverage &amp; transmitter propagation di wilayah STO Telkom Malang Kota menggunakan software Network Planning.</p>
             <div class="project-tech">
               <span class="tag">OptiSystem</span>
               <span class="tag">BER Analyzer</span>
-              <span class="tag">Fiber Optics</span>
+              <span class="tag">FTTx Planning</span>
+              <span class="tag">Signal Coverage (DL)</span>
             </div>
-            <button class="btn-detail" onclick="openModal('modal-fiber')">Rincian Pengujian Transmisi <i class="fa-solid fa-arrow-right"></i></button>
+            <button class="btn-detail" onclick="openModal('modal-fiber')">Rincian Simulasi Coverage <i class="fa-solid fa-arrow-right"></i></button>
           </div>
         </div>
       </div>
@@ -1047,11 +1072,11 @@
           <div class="timeline-dot"></div>
           <div class="timeline-content">
             <h3 class="timeline-role">Wakil Ketua Divisi Ekonomi Kreatif</h3>
-            <div class="timeline-org">Kabinet Nyambai Gawi Gadjah Lampung (2026)</div>
+            <div class="timeline-org">Kabinet Nyambai Gawi Gadjah Lampung (Okt 2025 – Sep 2026)</div>
             <ul class="timeline-bullets">
-              <li><strong>Operasional Booth Culfest Expo 2026:</strong> Memimpin perancangan booth kebudayaan Lampung, strategi pemasaran produk khas, serta manajemen stok dan alur penjagaan tim sales.</li>
-              <li><strong>Manajemen Sponsorship &amp; Kemitraan:</strong> Menginisiasi dan mengelola kerja sama kemitraan/sponsorship dengan Keripik Ashka Jaya &amp; Kopi Bubuk Klangenan untuk suplai produk acara.</li>
-              <li><strong>Pengadaan Korsa Resmi:</strong> Mengatur alur pengadaan busana korsa resmi organisasi dari pemilihan vendor hingga penyelesaian pengadaan.</li>
+              <li><strong>Operasional Booth Culfest Expo 2026:</strong> Memimpin perancangan booth kebudayaan Lampung, strategi pemasaran produk khas, serta alur penugasan tim sales.</li>
+              <li><strong>Manajemen Sponsorship &amp; Kemitraan:</strong> Mengelola kerja sama kemitraan UMKM untuk penyediaan suplai produk khas acara.</li>
+              <li><strong>Pengadaan Korsa Resmi:</strong> Mengkoordinasikan alur pengadaan korsa organisasi melalui Berita Acara Serah Terima.</li>
             </ul>
           </div>
         </div>
@@ -1059,11 +1084,11 @@
         <div class="timeline-item">
           <div class="timeline-dot"></div>
           <div class="timeline-content">
-            <h3 class="timeline-role">Staff Divisi Kemitraan &amp; Sponsorship</h3>
-            <div class="timeline-org">Event Ekspedisi Gadjah Mada (2026)</div>
+            <h3 class="timeline-role">Staff Divisi Fundraising (Kemitraan &amp; Sponsorship)</h3>
+            <div class="timeline-org">Ekspedisi Gadjah Mada (Des 2025 – Feb 2026)</div>
             <ul class="timeline-bullets">
-              <li>Mengelola pencarian dana operasional dan menjalin komunikasi resmi dengan mitra eksternal dari sektor FnB.</li>
-              <li>Mengomandoi penjualan merchandise khusus acara untuk mengoptimalkan perolehan dana mandiri event.</li>
+              <li>Mengelola pencarian dana operasional dan menyusun proposal kemitraan resmi dengan sponsor eksternal sektor FnB &amp; PTPN.</li>
+              <li>Mengomandoi penjualan merchandise resmi acara untuk menyokong kebutuhan perolehan dana mandiri event.</li>
             </ul>
           </div>
         </div>
@@ -1099,8 +1124,8 @@
         <div class="contact-card-box">
           <div class="contact-card-icon"><i class="fa-brands fa-github"></i></div>
           <div class="contact-card-title">GitHub</div>
-          <div class="contact-card-val">athayaichsan</div>
-          <a href="https://github.com/athayaichsan" target="_blank" class="btn-contact-action">
+          <div class="contact-card-val">Athaya25133</div>
+          <a href="https://github.com/Athaya25133" target="_blank" class="btn-contact-action">
             <i class="fa-solid fa-arrow-up-right-from-square"></i> Buka GitHub
           </a>
         </div>
@@ -1125,74 +1150,104 @@
   </footer>
 
   <!-- Modals Popup -->
+  <!-- Modal AMCloud -->
+  <div id="modal-amcloud" class="modal-overlay">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal('modal-amcloud')">&times;</button>
+      <span class="project-cat">Private Cloud &amp; 3-Node API Cluster</span>
+      <h3 style="font-size: 1.4rem; margin-bottom: 12px;">AMCloud Architecture Breakdown</h3>
+      <img src="https://raw.githubusercontent.com/Athaya25133/Portofolio-Athaya-Ichsan-Ramadhan/main/image_6bd167.jpg" alt="AMCloud Web Interface" class="modal-img-preview" onerror="this.style.display='none'">
+      <p style="color:var(--text-muted); font-size:0.9rem; margin-bottom: 16px;">
+        Infrastruktur private cloud bertoleransi kesalahan (failover pool) yang berjalan pada Ubuntu Server dengan cluster 3-node worker terdistribusi Nginx Reverse Proxy.
+      </p>
+      <ul style="font-size:0.9rem; color:var(--text-muted); padding-left:20px; line-height:1.7; margin-bottom: 20px;">
+        <li><strong>Cluster Topology:</strong> Primary Node (`portal.amcloud.local`) mengelola failover pool worker node 8001, 8002, 8003.</li>
+        <li><strong>Server Security:</strong> Konfigurasi UFW Firewall, Squid Proxy Audit (SARG), dan Corporate Webmail.</li>
+        <li><strong>Metrics:</strong> 99.9% Cluster Availability dengan integrasi Grafana Telemetry secara real-time.</li>
+      </ul>
+      <a href="https://arkaan-cloud.serveousercontent.com/" target="_blank" class="btn-primary" style="width:100%; justify-content:center;">
+        <i class="fa-solid fa-external-link-alt"></i> Buka Portal AMCloud Live
+      </a>
+    </div>
+  </div>
+
+  <!-- Modal Deteksi APD -->
+  <div id="modal-yolo" class="modal-overlay">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal('modal-yolo')">&times;</button>
+      <span class="project-cat">Computer Vision &amp; K3 Safety</span>
+      <h3 style="font-size: 1.4rem; margin-bottom: 12px;">Sistem Deteksi APD Lantai Bor Migas</h3>
+      <img src="https://raw.githubusercontent.com/Athaya25133/Portofolio-Athaya-Ichsan-Ramadhan/main/X-Banner%20APD%20Lantai%20Bor%20Migas%20%E2%80%93%20Revisi%20Expo%20Kelompok%206.pdf_20261202_091516_0000.jpg" alt="Poster APD YOLOv11" class="modal-img-preview" onerror="this.style.display='none'">
+      <p style="color:var(--text-muted); font-size:0.9rem; margin-bottom: 16px;">
+        Sistem pengawasan K3 berbasis Computer Vision untuk mendeteksi penggunaan helm, kacamata, sarung tangan, dan sepatu safety secara real-time pada rig PT Parama Data Unit.
+      </p>
+      <ul style="font-size:0.9rem; color:var(--text-muted); padding-left:20px; line-height:1.7; margin-bottom: 20px;">
+        <li><strong>Akurasi AI Model:</strong> 89.03% mAP@50 memanfaatkan kombinasi model YOLOv11s &amp; YOLOv11s-Pose (17 titik tubuh).</li>
+        <li><strong>Tech Stack:</strong> Frontend Next.js React 19 + Tailwind CSS, Backend FastAPI + WebSocket, DB SQLAlchemy.</li>
+        <li><strong>Fitur K3:</strong> Tracking multi-frame, log tren otomatis per jam, serta ekspor laporan K3 (PDF/CSV).</li>
+      </ul>
+      <a href="https://drive.google.com/file/d/1Aym93DkYerjKeo-_YQ-aUX7buPN3gMj8/view?usp=sharing" target="_blank" class="btn-primary" style="width:100%; justify-content:center;">
+        <i class="fa-solid fa-file-pdf"></i> Lihat Poster High-Res Poster K3
+      </a>
+    </div>
+  </div>
+
+  <!-- Modal Smart Fruit -->
   <div id="modal-fruit" class="modal-overlay">
     <div class="modal-box">
       <button class="modal-close" onclick="closeModal('modal-fruit')">&times;</button>
       <span class="project-cat">Smart Agriculture &amp; Network Infrastructure</span>
-      <h3 style="font-size: 1.4rem; margin-bottom: 12px;">Smart Fruit Quality Detection &amp; Network</h3>
+      <h3 style="font-size: 1.4rem; margin-bottom: 12px;">Smart Fruit Quality Detection</h3>
+      <img src="https://raw.githubusercontent.com/Athaya25133/Portofolio-Athaya-Ichsan-Ramadhan/main/WhatsApp%20Image%202026-12-06%20at%2000.02.22.jpeg" alt="Smart Fruit Hardware" class="modal-img-preview" onerror="this.style.display='none'">
       <p style="color:var(--text-muted); font-size:0.9rem; margin-bottom: 16px;">
-        Sistem penyortiran otomatis kualitas buah jeruk berbasis IoT (ESP32, kamera, sensor berat) yang terhubung ke arsitektur jaringan industri ter-segmentasi.
+        Sistem penyortiran otomatis kualitas buah berbasis IoT (ESP32 di bagian dasar chute) yang terhubung ke jaringan enterprise ter-segmentasi.
       </p>
-      <ul style="font-size:0.9rem; color:var(--text-muted); padding-left:20px; line-height:1.7;">
-        <li><strong>Sistem IoT:</strong> Mikrokontroler ESP32 memproses data sensor berat &amp; kamera, mengendalikan conveyor/servo sortir.</li>
-        <li><strong>Segmentasi VLAN:</strong> VLAN 10 (IoT), VLAN 20 (Server), VLAN 30 (Admin), VLAN 40 (Security), dan VLAN 99 (Management).</li>
-        <li><strong>Core Routing &amp; DHCP:</strong> Multilayer Switch Cisco 3560 untuk Inter-VLAN Routing dan DHCP Relay.</li>
-        <li><strong>Keamanan ACL:</strong> Kebijakan Access Control List untuk membatasi akses segmen CCTV/Security ke Server pusat.</li>
+      <ul style="font-size:0.9rem; color:var(--text-muted); padding-left:20px; line-height:1.7; margin-bottom: 20px;">
+        <li><strong>Mekanisme Hardware:</strong> Dual-path sorting chute berbasis ESP32 edge controller untuk pemilahan kompartemen.</li>
+        <li><strong>Infrastruktur Jaringan:</strong> Segmentasi Inter-VLAN Routing (VLAN IoT, Server, Admin) via Multilayer Switch Cisco.</li>
+        <li><strong>Security:</strong> Penerapan Access Control List (ACL) untuk proteksi trafik data sensor IoT dan server pusat.</li>
       </ul>
+      <a href="https://youtu.be/aXYpxOV6oWE?si=o41KkqKbRilfFY_j" target="_blank" class="btn-primary" style="width:100%; justify-content:center;">
+        <i class="fa-brands fa-youtube"></i> Tonton Demo Video Mekanisme
+      </a>
     </div>
   </div>
 
-  <div id="modal-amcloud" class="modal-overlay">
-    <div class="modal-box">
-      <button class="modal-close" onclick="closeModal('modal-amcloud')">&times;</button>
-      <span class="project-cat">Spesifikasi Arsitektur Sistem</span>
-      <h3 style="font-size: 1.4rem; margin-bottom: 12px;">AMCloud — Private Cloud Cluster</h3>
-      <p style="color:var(--text-muted); font-size:0.9rem; margin-bottom: 16px;">
-        Sistem ini berjalan di Server Ubuntu (IP: 10.33.109.102) dengan 3-Node FastAPI Worker Cluster yang terdistribusi secara round-robin oleh Nginx Reverse Proxy.
-      </p>
-      <ul style="font-size:0.9rem; color:var(--text-muted); padding-left:20px; line-height:1.7;">
-        <li><strong>Load Balancing:</strong> FastAPI Worker Node 1 (8001), Node 2 (8002), Node 3 (8003).</li>
-        <li><strong>Security:</strong> UFW Firewall menutup akses database PostgreSQL dari luar dan membatasi SSH.</li>
-        <li><strong>Monitoring &amp; Audit:</strong> Visualisasi Grafana telemetri real-time dan Squid Proxy + SARG untuk audit trafik.</li>
-      </ul>
-    </div>
-  </div>
-
+  <!-- Modal Fire Fighting Robot -->
   <div id="modal-robot" class="modal-overlay">
     <div class="modal-box">
       <button class="modal-close" onclick="closeModal('modal-robot')">&times;</button>
-      <span class="project-cat">Detail Sistem IoT &amp; Hardware</span>
-      <h3 style="font-size: 1.4rem; margin-bottom: 12px;">Fire Fighting Robot (ESP32)</h3>
+      <span class="project-cat">Robotics &amp; Embedded System</span>
+      <h3 style="font-size: 1.4rem; margin-bottom: 12px;">Fire Fighting Robot (Auto Fire Chaser)</h3>
+      <img src="https://raw.githubusercontent.com/Athaya25133/Portofolio-Athaya-Ichsan-Ramadhan/main/image_61e38a.jpg" alt="Robot Pemadam Api" class="modal-img-preview" onerror="this.style.display='none'">
       <p style="color:var(--text-muted); font-size:0.9rem; margin-bottom: 16px;">
-        Robot otonom yang memproses sinyal analog 3 sensor api inframerah (Kiri, Tengah, Kanan) untuk pengambilan keputusan pergerakan secara cerdas.
+        Robot otonom pemadam titik api berbasis mikrokontroler ESP32 dengan sistem pergerakan 4WD dan notifikasi otomatis darurat.
       </p>
-      <ul style="font-size:0.9rem; color:var(--text-muted); padding-left:20px; line-height:1.7;">
-        <li><strong>Aktuator:</strong> Driver Motor L298N + 4 BO Motors untuk manuver pergerakan.</li>
-        <li><strong>Pemadaman:</strong> Servo sweep nozzle + Pompa air 5V via TIP122 transistor switch.</li>
-        <li><strong>Peringatan Real-Time:</strong> Mengirimkan sinyal notifikasi darurat "Fire Detected" otomatis via Bot Telegram.</li>
+      <ul style="font-size:0.9rem; color:var(--text-muted); padding-left:20px; line-height:1.7; margin-bottom: 20px;">
+        <li><strong>Deteksi Api:</strong> Multi-channel Flame Array Sensors (spektrum inframerah api) untuk navigasi arah.</li>
+        <li><strong>Aktuator &amp; Pompa:</strong> L298N Motor Driver, 4 DC Motors, Relay Module, dan Pompa Air DC mini + Nozzle selang.</li>
+        <li><strong>Integrasi IoT:</strong> Bot Telegram mengirimkan alertNotif darurat real-time saat titik api terdeteksi.</li>
       </ul>
+      <a href="https://youtu.be/uogMINVfnYs?si=Ev1XVnkeuHsshKn9" target="_blank" class="btn-primary" style="width:100%; justify-content:center;">
+        <i class="fa-brands fa-youtube"></i> Tonton Pengujian Pemadaman Robot
+      </a>
     </div>
   </div>
 
-  <div id="modal-yolo" class="modal-overlay">
-    <div class="modal-box">
-      <button class="modal-close" onclick="closeModal('modal-yolo')">&times;</button>
-      <span class="project-cat">Detail Model Deep Learning</span>
-      <h3 style="font-size: 1.4rem; margin-bottom: 12px;">YOLOv11 APD Detection</h3>
-      <p style="color:var(--text-muted); font-size:0.9rem;">
-        Pipeline deteksi objek otomatis menggunakan YOLOv11 yang dilatih khusus untuk mendeteksi penggunaan APD (helm, kacamata, sarung tangan, sepatu) pada sektor eksplorasi minyak dan gas bumi.
-      </p>
-    </div>
-  </div>
-
+  <!-- Modal Fiber Optics -->
   <div id="modal-fiber" class="modal-overlay">
     <div class="modal-box">
       <button class="modal-close" onclick="closeModal('modal-fiber')">&times;</button>
-      <span class="project-cat">Detail Transmisi Optik</span>
-      <h3 style="font-size: 1.4rem; margin-bottom: 12px;">Simulasi Transmisi OptiSystem</h3>
-      <p style="color:var(--text-muted); font-size:0.9rem;">
-        Perancangan topologi jaringan kabel serat optik fisik dan logis sekitar STO Telkom Malang Kota. Seluruh 8 jalur penerima divalidasi keandalannya menggunakan instrumen statistik BER Analyzer dan visualisasi Eye Diagram.
+      <span class="project-cat">Telecommunication &amp; Network Planning</span>
+      <h3 style="font-size: 1.4rem; margin-bottom: 12px;">Simulasi Jaringan Optik STO Telkom Malang</h3>
+      <img src="https://raw.githubusercontent.com/Athaya25133/Portofolio-Athaya-Ichsan-Ramadhan/main/image_6c3e0b.png" alt="Coverage Map Fiber Optik" class="modal-img-preview" onerror="this.style.display='none'">
+      <p style="color:var(--text-muted); font-size:0.9rem; margin-bottom: 16px;">
+        Perencanaan topologi fisik &amp; logis jaringan serat optik serta simulasi sebaran daya sinyal transmitter di area Telkom Malang Kota.
       </p>
+      <ul style="font-size:0.9rem; color:var(--text-muted); padding-left:20px; line-height:1.7;">
+        <li><strong>Pemetaan Cakupan:</strong> Signal Level Coverage (DL), Automatic Cell Planning (ACP), &amp; Multi-point Interference.</li>
+        <li><strong>Evaluasi Transmisi:</strong> Analisis redaman jaringan optik dan pengujian kualitas sinyal menggunakan BER Analyzer &amp; Eye Diagram.</li>
+      </ul>
     </div>
   </div>
 
@@ -1331,7 +1386,9 @@
     function filterProjects(cat) {
       const btns = document.querySelectorAll('.filter-btn');
       btns.forEach(b => b.classList.remove('active'));
-      event.target.classList.add('active');
+      if (event && event.target) {
+        event.target.classList.add('active');
+      }
 
       const cards = document.querySelectorAll('.project-card');
       cards.forEach(card => {
