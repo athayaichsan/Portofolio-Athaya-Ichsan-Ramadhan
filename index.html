@@ -433,7 +433,14 @@
     .skill-cat {
       font-size: 1.1rem;
       font-weight: 700;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
+    }
+
+    .skill-desc {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+      line-height: 1.5;
     }
 
     .skill-tags {
@@ -862,7 +869,7 @@
           <span id="typedText"></span>
         </div>
         <p class="hero-desc">
-          Berfokus pada perancangan <strong>Infrastruktur Network Engineering, Private Cloud &amp; Security</strong>, administrasi Server Linux, simulasi jaringan Serat Optik, serta integrasi sistem cerdas berbasis IoT &amp; Computer Vision.
+          Berfokus pada perancangan <strong>Infrastruktur Network Engineering, Private Cloud &amp; Security</strong>, administrasi Server Linux &amp; Database, simulasi jaringan Serat Optik, serta integrasi sistem cerdas berbasis IoT &amp; Computer Vision.
         </p>
         <div class="hero-ctas">
           <a href="#projects" class="btn-primary">
@@ -899,10 +906,10 @@
           </div>
         </div>
         <div class="highlight-card">
-          <div class="highlight-icon"><i class="fa-solid fa-handshake"></i></div>
+          <div class="highlight-icon"><i class="fa-solid fa-database"></i></div>
           <div>
-            <h3 class="highlight-title">Sponsorship &amp; Leadership</h3>
-            <p class="highlight-desc">Pengalaman kemitraan sponsor (PTPN &amp; UMKM lokal) serta operasional booth Culfest Expo 2026.</p>
+            <h3 class="highlight-title">Server &amp; Database Administration</h3>
+            <p class="highlight-desc">Administrasi Linux/Windows Server serta pengelolaan basis data relasional &amp; dokumen (Oracle SQL &amp; MongoDB).</p>
           </div>
         </div>
       </div>
@@ -939,6 +946,17 @@
             <span class="tag">BIND9 DNS</span>
             <span class="tag">Grafana Telemetry</span>
             <span class="tag">Docker Containers</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
+          <h3 class="skill-cat">Database System Administration &amp; Development</h3>
+          <p class="skill-desc">Pengelolaan basis data untuk penyimpanan, kueri, dan manajemen data terstruktur maupun tidak terstruktur.</p>
+          <div class="skill-tags">
+            <span class="tag">Oracle SQL</span>
+            <span class="tag">MongoDB</span>
+            <span class="tag">Database Design &amp; Query</span>
+            <span class="tag">Data Management</span>
           </div>
         </div>
         <div class="skill-card">
@@ -986,11 +1004,11 @@
               <span class="tag">Docker</span>
               <span class="tag">Grafana</span>
             </div>
-            <button class="btn-detail" onclick="openModal('modal-amcloud')">Rincian Arsitektur Sistem <i class="fa-solid fa-arrow-right"></i></button>
+            <button class="btn-detail" onclick="openModal('modal-amcloud')">Rincian Arsitektur &amp; Dokumentasi <i class="fa-solid fa-arrow-right"></i></button>
           </div>
         </div>
 
-        <!-- Project 2: Sistem Deteksi APD (Termasuk Link Video Drive & Poster) -->
+        <!-- Project 2: Sistem Deteksi APD -->
         <div class="project-card" data-category="ai">
           <img src="apd.png" alt="Sistem Deteksi APD" class="project-thumb">
           <div class="project-body">
@@ -1180,13 +1198,13 @@
         <li><strong>Server Security:</strong> Konfigurasi UFW Firewall, Squid Proxy Audit (SARG), dan Corporate Webmail.</li>
         <li><strong>Metrics:</strong> 99.9% Cluster Availability dengan integrasi Grafana Telemetry secara real-time.</li>
       </ul>
-      <a href="https://arkaan-cloud.serveousercontent.com/" target="_blank" class="btn-primary" style="width:100%; justify-content:center;">
-        <i class="fa-solid fa-external-link-alt"></i> Buka Portal AMCloud Live
+      <a href="https://drive.google.com/file/d/1DSWg-15hUP6Q9o8gNFUhZx_ufmvxEBbq/view?usp=drive_link" target="_blank" class="btn-primary" style="width:100%; justify-content:center;">
+        <i class="fa-brands fa-google-drive"></i> Lihat Dokumentasi Proyek AMCloud (Google Drive)
       </a>
     </div>
   </div>
 
-  <!-- Modal Sistem Deteksi APD (Dengan Dual Tombol Google Drive: Video Demo & Poster) -->
+  <!-- Modal Sistem Deteksi APD -->
   <div id="modal-yolo" class="modal-overlay">
     <div class="modal-box">
       <button class="modal-close" onclick="closeModal('modal-yolo')">&times;</button>
@@ -1379,8 +1397,8 @@
       const roles = [
         "Network & Security Engineer",
         "Private Cloud & System Admin",
-        "IoT & Embedded System Developer",
-        "UGM Internet Engineering Student"
+        "Database System Admin & Developer",
+        "IoT & Embedded System Developer"
       ];
       let roleIdx = 0;
       let charIdx = 0;
