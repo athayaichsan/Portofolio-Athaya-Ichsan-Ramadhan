@@ -133,13 +133,14 @@
     .nav-right {
       display: flex;
       align-items: center;
-      gap: 24px;
+      gap: 16px;
     }
 
     .nav-links {
       display: flex;
       gap: 24px;
       list-style: none;
+      margin-right: 8px;
     }
 
     .nav-links a {
@@ -152,6 +153,28 @@
 
     .nav-links a:hover {
       color: var(--primary);
+    }
+
+    /* Print Button in Nav */
+    .btn-nav-print {
+      background: var(--primary);
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 10px;
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.2s ease;
+    }
+
+    .btn-nav-print:hover {
+      background: var(--primary-hover);
+      transform: translateY(-1px);
     }
 
     /* Theme Switcher Toggle */
@@ -238,13 +261,13 @@
 
     .hero-ctas {
       display: flex;
-      gap: 16px;
+      gap: 14px;
       flex-wrap: wrap;
       margin-bottom: 32px;
     }
 
     .btn-primary {
-      padding: 14px 28px;
+      padding: 14px 24px;
       background: var(--primary);
       color: white !important;
       text-decoration: none;
@@ -255,6 +278,10 @@
       display: inline-flex;
       align-items: center;
       gap: 10px;
+      border: none;
+      font-family: inherit;
+      font-size: 0.95rem;
+      cursor: pointer;
     }
 
     .btn-primary:hover {
@@ -263,7 +290,7 @@
     }
 
     .btn-secondary {
-      padding: 14px 28px;
+      padding: 14px 24px;
       background: var(--bg-card);
       color: var(--text-dark) !important;
       text-decoration: none;
@@ -275,6 +302,9 @@
       display: inline-flex;
       align-items: center;
       gap: 10px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      cursor: pointer;
     }
 
     .btn-secondary:hover {
@@ -577,6 +607,15 @@
       border-color: var(--primary);
     }
 
+    /* Print-Only Link Info */
+    .print-link-info {
+      display: none;
+      font-size: 0.8rem;
+      color: #2563EB;
+      margin-top: 8px;
+      word-break: break-all;
+    }
+
     /* Timeline Section */
     .timeline-wrapper {
       max-width: 800px;
@@ -645,9 +684,9 @@
     /* Contact Cards Container */
     .contact-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
       gap: 24px;
-      max-width: 960px;
+      max-width: 1000px;
       margin: 0 auto;
     }
 
@@ -823,6 +862,250 @@
       .hero-title { font-size: 2.3rem; }
       .section-title { font-size: 1.8rem; }
     }
+
+    /* =======================================================
+       PRINT / EXPORT TO PDF STYLES (@media print)
+       ======================================================= */
+    @media print {
+      @page {
+        size: A4 portrait;
+        margin: 12mm 14mm;
+      }
+
+      /* Paksa tema terang & tinta hitam tajam saat dicetak */
+      body, :root[data-theme="dark"], :root[data-theme="light"] {
+        background: #FFFFFF !important;
+        color: #0F172A !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+        font-size: 10pt;
+      }
+
+      /* Sembunyikan elemen interaktif & navigasi web */
+      #particleCanvas,
+      header,
+      .hero-ctas,
+      .project-filters,
+      .btn-detail,
+      .btn-contact-action,
+      .click-hint-print,
+      .modal-overlay,
+      .toast {
+        display: none !important;
+      }
+
+      /* Pastikan semua section terlihat tanpa animasi scroll */
+      section {
+        opacity: 1 !important;
+        transform: none !important;
+        padding: 18px 0 !important;
+        page-break-inside: auto;
+      }
+
+      .container {
+        max-width: 100% !important;
+        padding: 0 !important;
+      }
+
+      /* Penataan Hero untuk versi cetak */
+      .hero-section {
+        display: block !important;
+        padding: 0 0 16px 0 !important;
+        border-bottom: 2px solid #E2E8F0;
+        margin-bottom: 12px;
+      }
+
+      .hero-title {
+        font-size: 22pt !important;
+        margin-bottom: 6px !important;
+      }
+
+      .hero-title span {
+        -webkit-text-fill-color: #2563EB !important;
+        color: #2563EB !important;
+      }
+
+      .typing-wrapper {
+        display: none !important;
+      }
+
+      .hero-desc {
+        max-width: 100% !important;
+        font-size: 9.5pt !important;
+        color: #334155 !important;
+        margin-bottom: 12px !important;
+      }
+
+      .quick-contacts {
+        margin-bottom: 14px !important;
+      }
+
+      .social-link-btn {
+        border: 1px solid #CBD5E1 !important;
+        background: #F8FAFC !important;
+        color: #0F172A !important;
+        padding: 4px 10px !important;
+        font-size: 8.5pt !important;
+      }
+
+      .hero-highlights-container {
+        display: grid !important;
+        grid-template-columns: repeat(3, 1fr) !important;
+        gap: 10px !important;
+      }
+
+      .highlight-card {
+        padding: 10px !important;
+        border: 1px solid #CBD5E1 !important;
+        background: #F8FAFC !important;
+        box-shadow: none !important;
+      }
+
+      .highlight-icon {
+        width: 28px !important;
+        height: 28px !important;
+        font-size: 0.9rem !important;
+      }
+
+      .highlight-title {
+        font-size: 9pt !important;
+      }
+
+      .highlight-desc {
+        font-size: 8pt !important;
+      }
+
+      .section-header {
+        margin: 0 0 16px 0 !important;
+        text-align: left !important;
+        max-width: 100% !important;
+        border-bottom: 1px solid #CBD5E1;
+        padding-bottom: 6px;
+      }
+
+      .section-title {
+        font-size: 14pt !important;
+        color: #0F172A !important;
+      }
+
+      /* Grid Keahlian 2 kolom rapi */
+      .skills-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 12px !important;
+      }
+
+      .skill-card {
+        padding: 14px !important;
+        border: 1px solid #CBD5E1 !important;
+        background: #FFFFFF !important;
+        box-shadow: none !important;
+        break-inside: avoid;
+      }
+
+      .skill-icon {
+        display: none !important;
+      }
+
+      .tag {
+        background: #F1F5F9 !important;
+        border: 1px solid #CBD5E1 !important;
+        color: #1E293B !important;
+        font-size: 7.5pt !important;
+        padding: 2px 6px !important;
+      }
+
+      /* Tampilkan semua kartu proyek tanpa terpotong halaman */
+      .projects-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 14px !important;
+      }
+
+      .project-card {
+        display: flex !important;
+        border: 1px solid #CBD5E1 !important;
+        background: #FFFFFF !important;
+        box-shadow: none !important;
+        break-inside: avoid;
+      }
+
+      .project-thumb {
+        height: 120px !important;
+      }
+
+      .project-body {
+        padding: 12px !important;
+      }
+
+      .project-title {
+        font-size: 10pt !important;
+      }
+
+      .project-desc {
+        font-size: 8.5pt !important;
+        color: #334155 !important;
+        margin-bottom: 8px !important;
+      }
+
+      /* Tampilkan URL tautan dokumentasi saat dicetak */
+      .print-link-info {
+        display: block !important;
+      }
+
+      /* Pengalaman Organisasi */
+      .timeline-wrapper {
+        max-width: 100% !important;
+      }
+
+      .timeline-item {
+        margin-bottom: 14px !important;
+        padding-left: 28px !important;
+        break-inside: avoid;
+      }
+
+      .timeline-content {
+        padding: 14px !important;
+        border: 1px solid #CBD5E1 !important;
+        background: #FFFFFF !important;
+        box-shadow: none !important;
+      }
+
+      .timeline-content img {
+        height: 130px !important;
+      }
+
+      .timeline-bullets {
+        font-size: 8.5pt !important;
+        color: #334155 !important;
+      }
+
+      /* Kontak */
+      .contact-grid {
+        grid-template-columns: repeat(4, 1fr) !important;
+        gap: 10px !important;
+        break-inside: avoid;
+      }
+
+      .contact-card-box {
+        padding: 10px !important;
+        border: 1px solid #CBD5E1 !important;
+        background: #F8FAFC !important;
+        box-shadow: none !important;
+      }
+
+      .contact-card-icon {
+        display: none !important;
+      }
+
+      .contact-card-val {
+        font-size: 8pt !important;
+        margin-bottom: 0 !important;
+      }
+
+      footer {
+        padding: 12px 0 0 0 !important;
+        font-size: 8pt !important;
+      }
+    }
   </style>
 </head>
 <body>
@@ -846,6 +1129,9 @@
           <li><a href="#experience">Pengalaman</a></li>
           <li><a href="#contact">Kontak</a></li>
         </ul>
+        <button class="btn-nav-print" onclick="printPortfolio()" title="Cetak atau Simpan sebagai PDF">
+          <i class="fa-solid fa-file-pdf"></i> PDF
+        </button>
         <button class="theme-toggle" id="themeToggleBtn" onclick="toggleTheme()" title="Ubah Mode Terang/Gelap">
           <i class="fa-solid fa-moon" id="themeIcon"></i>
         </button>
@@ -875,16 +1161,19 @@
           <a href="#projects" class="btn-primary">
             Eksplorasi Projek Terkini <i class="fa-solid fa-arrow-down"></i>
           </a>
+          <button onclick="printPortfolio()" class="btn-secondary">
+            <i class="fa-solid fa-download"></i> Download / Print PDF
+          </button>
           <a href="#contact" class="btn-secondary">
             Hubungi Langsung <i class="fa-solid fa-paper-plane"></i>
           </a>
         </div>
         <div class="quick-contacts">
           <a href="https://github.com/Athaya25133" target="_blank" class="social-link-btn">
-            <i class="fa-brands fa-github"></i> GitHub Profile <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.75rem;"></i>
+            <i class="fa-brands fa-github"></i> GitHub: Athaya25133
           </a>
           <a href="https://www.linkedin.com/in/athaya-ichsan-ramadhan-3a92a1329" target="_blank" class="social-link-btn">
-            <i class="fa-brands fa-linkedin"></i> LinkedIn <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.75rem;"></i>
+            <i class="fa-brands fa-linkedin"></i> LinkedIn: Athaya Ichsan Ramadhan
           </a>
         </div>
       </div>
@@ -1004,6 +1293,7 @@
               <span class="tag">Docker</span>
               <span class="tag">Grafana</span>
             </div>
+            <div class="print-link-info">Dokumentasi: https://drive.google.com/file/d/1DSWg-15hUP6Q9o8gNFUhZx_ufmvxEBbq/view?usp=drive_link</div>
             <button class="btn-detail" onclick="openModal('modal-amcloud')">Rincian Arsitektur &amp; Dokumentasi <i class="fa-solid fa-arrow-right"></i></button>
           </div>
         </div>
@@ -1021,6 +1311,7 @@
               <span class="tag">FastAPI</span>
               <span class="tag">Next.js React</span>
             </div>
+            <div class="print-link-info">Demo &amp; Poster: https://drive.google.com/file/d/1Aym93DkYerjKeo-_YQ-aUX7buPN3gMj8/view?usp=sharing</div>
             <button class="btn-detail" onclick="openModal('modal-yolo')">Rincian Model AI &amp; K3 <i class="fa-solid fa-arrow-right"></i></button>
           </div>
         </div>
@@ -1038,6 +1329,7 @@
               <span class="tag">ThingSpeak</span>
               <span class="tag">Packet Tracer</span>
             </div>
+            <div class="print-link-info">Video Demo: https://youtu.be/aXYpxOV6oWE</div>
             <button class="btn-detail" onclick="openModal('modal-fruit')">Rincian Arsitektur &amp; Mekanisme <i class="fa-solid fa-arrow-right"></i></button>
           </div>
         </div>
@@ -1055,6 +1347,7 @@
               <span class="tag">L298N Driver</span>
               <span class="tag">Bot Telegram</span>
             </div>
+            <div class="print-link-info">Video Demo: https://youtu.be/uogMINVfnYs</div>
             <button class="btn-detail" onclick="openModal('modal-robot')">Rincian Hardware &amp; Bot <i class="fa-solid fa-arrow-right"></i></button>
           </div>
         </div>
@@ -1094,7 +1387,7 @@
             
             <div style="margin-bottom: 16px; cursor: pointer;" onclick="openModal('modal-exp-nyambai')">
               <img src="nyambai.jpg" alt="Dokumentasi Culfest Expo 2026" class="project-thumb" style="border-radius: 12px; height: 200px; width: 100%; object-fit: cover; border: 1px solid var(--border-color);">
-              <div style="font-size: 0.78rem; color: var(--primary); font-weight: 600; margin-top: 6px; display: flex; align-items: center; gap: 6px;">
+              <div class="click-hint-print" style="font-size: 0.78rem; color: var(--primary); font-weight: 600; margin-top: 6px; display: flex; align-items: center; gap: 6px;">
                 <i class="fa-solid fa-image"></i> Klik untuk melihat foto dokumentasi Culfest Expo 2026
               </div>
             </div>
@@ -1115,7 +1408,7 @@
             
             <div style="margin-bottom: 16px; cursor: pointer;" onclick="openModal('modal-exp-egm')">
               <img src="egm.jpg" alt="Dokumentasi Panitia Ekspedisi Gadjah Mada" class="project-thumb" style="border-radius: 12px; height: 200px; width: 100%; object-fit: cover; border: 1px solid var(--border-color);">
-              <div style="font-size: 0.78rem; color: var(--primary); font-weight: 600; margin-top: 6px; display: flex; align-items: center; gap: 6px;">
+              <div class="click-hint-print" style="font-size: 0.78rem; color: var(--primary); font-weight: 600; margin-top: 6px; display: flex; align-items: center; gap: 6px;">
                 <i class="fa-solid fa-image"></i> Klik untuk melihat foto dokumentasi panitia Ekspedisi Gadjah Mada
               </div>
             </div>
@@ -1328,6 +1621,13 @@
       } else {
         icon.className = 'fa-solid fa-moon';
       }
+    }
+
+    function printPortfolio() {
+      // Tampilkan seluruh kartu proyek dan section sebelum mencetak
+      document.querySelectorAll('section').forEach(sec => sec.classList.add('visible'));
+      document.querySelectorAll('.project-card').forEach(card => card.style.display = 'flex');
+      window.print();
     }
 
     (function initCanvas() {
